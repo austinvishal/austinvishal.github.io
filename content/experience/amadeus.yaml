@@ -1,0 +1,14 @@
+id: amadeus
+company: Amadeus
+role: Software Development Engineer
+location: France
+start: 2024
+end: 2025
+tags: [cpp, python, kafka, containers]
+summary: >
+  Software development for the Seating product class in C++ and Python.
+highlights:
+  - Containerized microservices for the unification of big data.
+  - CI/CD pipelines, Kafka and Linux for high-performance data pipelines.
+  - Test-driven development with Robot Framework to ensure scalability and robustness.
+  - AI-based tools for analysing seat-map data.

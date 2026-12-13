@@ -1,0 +1,13 @@
+id: iit-rehab
+company: Italian Institute of Technology, REHAB Technologies
+role: Senior Research Engineer
+location: Italy
+start: 2022
+end: 2023
+tags: [cpp, qt, motion-control, iec-62304]
+summary: >
+  Software for Float, an upper-limb shoulder exoskeleton, in Qt, C++ and C.
+highlights:
+  - Finite-state-machine architecture and simulation of the assistive robot.
+  - Motion control, CAN communication and kinematic strategies for a 7-DOF custom serial robot with series-elastic actuators.
+  - Development under the ISO 13485 quality management system and the IEC 62304 software standard.

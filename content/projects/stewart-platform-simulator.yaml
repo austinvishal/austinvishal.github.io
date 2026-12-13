@@ -1,0 +1,11 @@
+id: stewart-platform-simulator
+name: Stewart platform motion simulator
+subtitle: 7-DOF full flight and driving simulation
+organisation: University of Genoa
+parent: unige-research
+start: 2020
+end: 2022
+stack: [C++]
+summary: >
+  Software and motion control for a 7-DOF Stewart platform used for full
+  flight and driving simulation.

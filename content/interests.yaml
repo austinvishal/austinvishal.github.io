@@ -1,0 +1,14 @@
+# Interests section on the About page and the CV. It's hidden while
+# `heading` is empty. To add one, fill in heading/tagline/summary and
+# highlights (see the commented example), and set `interests: true` in
+# content/profiles/default.yaml.
+heading: ""
+tagline: ""
+summary: ""
+highlights: []
+# highlights:
+#   - title: Something you're proud of
+#     date: 2023-06
+#     location: City, Country
+#     description: >
+#       What happened, in a sentence or two.

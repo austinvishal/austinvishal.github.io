@@ -1,0 +1,11 @@
+id: irccyn
+company: Institut de Recherche en Communications et Cybernétique de Nantes (IRCCyN)
+role: Software Developer
+location: France
+start: 2014
+end: 2014
+tags: [python, opengl]
+summary: >
+  Interactive user interface for SYMORO (Symbolic Modelling of Robots).
+highlights:
+  - Designed and implemented an interactive user interface for the SYMORO platform using Python and OpenGL, open-source software for robotic system visualisation.

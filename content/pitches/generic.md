@@ -1,0 +1,1 @@
+Physical AI engineer with multi-disciplinary research and industry experience in real-time systems, computational geometry, robotics, learning-based approaches, medical imaging and computer vision. Expertise in C++ and Python software algorithms, kinematics, computer vision and data pipelines, agile product engineering, leadership and effective communication.

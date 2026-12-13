@@ -1,0 +1,38 @@
+# Default profile: builds the public CV linked from the website (cv.pdf).
+# Lists use the `id` of each file in content/. Order = order on the CV.
+
+pitch: pitches/generic.md
+
+# The website CV is public, so email and phone are hidden.
+contact_hide: [email, phone]
+
+experience:
+  - caranx-medical
+  - amadeus
+  - iit-rehab
+  - unige-research
+  - irccyn
+  - soliton
+
+education:
+  - phd-unige
+  - msc-unige-robotics
+  - msc-ecn
+  - be-anna
+
+projects: []
+
+# Order = order on the CV. Add ids of new files in content/publications/.
+publications:
+  - bodo-assist-as-needed-biorob-2024
+  - hedra-robosoft-2022
+  - htc-vive-pose-tracking-access-2021
+  - tendon-driven-robot-isr-2021
+  - storm-screw-theory-iros-2020
+  - four-bar-gripper-ark-2020
+  - vr-rehabilitation-wire-system-raad-2020
+  - cable-revolute-joint-irc-2019
+
+interests: false
+
+highlight: [caranx-medical]

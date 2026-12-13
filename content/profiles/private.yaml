@@ -1,0 +1,35 @@
+# Same as default but keeps email and phone, for direct applications:
+#   CONTACT_EMAIL=you@example.com CONTACT_PHONE="+39 ..." make cv PROFILE=content/profiles/private.yaml
+
+pitch: pitches/generic.md
+
+experience:
+  - caranx-medical
+  - amadeus
+  - iit-rehab
+  - unige-research
+  - irccyn
+  - soliton
+
+education:
+  - phd-unige
+  - msc-unige-robotics
+  - msc-ecn
+  - be-anna
+
+projects: []
+
+# Order = order on the CV. Add ids of new files in content/publications/.
+publications:
+  - bodo-assist-as-needed-biorob-2024
+  - hedra-robosoft-2022
+  - htc-vive-pose-tracking-access-2021
+  - tendon-driven-robot-isr-2021
+  - storm-screw-theory-iros-2020
+  - four-bar-gripper-ark-2020
+  - vr-rehabilitation-wire-system-raad-2020
+  - cable-revolute-joint-irc-2019
+
+interests: false
+
+highlight: [caranx-medical]

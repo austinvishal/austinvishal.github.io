@@ -1,0 +1,13 @@
+id: soliton
+company: Soliton Technologies
+role: Project Engineer
+location: India
+start: 2012
+end: 2012
+tags: [labview]
+summary: >
+  Test automation for semiconductor chip design validation.
+highlights:
+  - Automated measurement-based testing with National Instruments LabVIEW to validate semiconductor chip designs against their specifications.
+  - Supported the electronic design automation (EDA) team and standardised instrument drivers for oscilloscopes, digital I/O and signal generators.
+  - Designed system-level user interfaces for driver validation, improving the consistency and quality of instrument drivers for end users.

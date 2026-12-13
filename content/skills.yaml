@@ -1,0 +1,45 @@
+skills:
+  # Programming
+  - { id: cpp,          label: C++,                      group: Programming }
+  - { id: python,       label: Python,                   group: Programming }
+  - { id: c,            label: C,                        group: Programming }
+  - { id: qt,           label: Qt,                       group: Programming }
+
+  # AI & Computer Vision
+  - { id: pytorch,      label: PyTorch,                  group: "AI & Computer Vision" }
+  - { id: cnn,          label: CNNs,                     group: "AI & Computer Vision" }
+  - { id: transformers, label: Transformers,             group: "AI & Computer Vision" }
+  - { id: medical-imaging, label: "Medical image analysis", group: "AI & Computer Vision" }
+  - { id: opencv,       label: OpenCV,                   group: "AI & Computer Vision" }
+  - { id: kalman,       label: "Kalman filtering",       group: "AI & Computer Vision" }
+
+  # Robotics & Control
+  - { id: kinematics,   label: Kinematics,               group: "Robotics & Control" }
+  - { id: motion-control, label: "Motion control",       group: "Robotics & Control" }
+  - { id: fsm,          label: "State machines",         group: "Robotics & Control" }
+  - { id: ros,          label: ROS,                      group: "Robotics & Control" }
+  - { id: can,          label: CAN,                      group: "Robotics & Control" }
+  - { id: embedded,     label: "Embedded programming",   group: "Robotics & Control" }
+
+  # Software Engineering
+  - { id: devsecops,    label: "CI/CD & DevSecOps",      group: "Software Engineering" }
+  - { id: tdd,          label: "TDD / BDD",              group: "Software Engineering" }
+  - { id: robot-framework, label: "Robot Framework",     group: "Software Engineering" }
+  - { id: containers,   label: "Containerized microservices", group: "Software Engineering" }
+  - { id: kafka,        label: Kafka,                    group: "Software Engineering" }
+  - { id: git,          label: Git,                      group: "Software Engineering" }
+  - { id: agile,        label: Agile,                    group: "Software Engineering" }
+
+  # Medical Devices
+  - { id: iec-62304,    label: "IEC 62304",              group: "Medical Devices" }
+  - { id: iso-13485,    label: "ISO 13485",              group: "Medical Devices" }
+  - { id: risk-mgmt,    label: "Risk management",        group: "Medical Devices" }
+  - { id: v-and-v,      label: "V&V",                    group: "Medical Devices" }
+  - { id: ce-fda,       label: "CE mark & FDA submissions", group: "Medical Devices" }
+
+  # Tools & Platforms
+  - { id: linux,        label: Linux,                    group: "Tools & Platforms" }
+  - { id: windows,      label: Windows,                  group: "Tools & Platforms" }
+  - { id: solidworks,   label: SolidWorks,               group: "Tools & Platforms" }
+  - { id: creo,         label: Creo,                     group: "Tools & Platforms" }
+  - { id: labview,      label: LabVIEW,                  group: "Tools & Platforms" }

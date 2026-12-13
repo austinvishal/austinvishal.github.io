@@ -1,0 +1,18 @@
+id: caranx-medical
+company: Caranx Medical (Carvolix)
+role: Senior Software Engineer
+location: France
+start: 2026
+end: present
+tags: [pytorch, medical-imaging, devsecops, iec-62304]
+tagline: AI software for surgical TAVI procedures in aortic stenosis.
+summary: >
+  Software development for a healthcare AI application used in TAVI
+  (transcatheter aortic valve implantation) procedures for aortic stenosis.
+highlights:
+  - Medical image analysis using PyTorch, CNN and Transformer architectures, with Kalman filter estimation.
+  - Controller architecture for a closed-loop assistive mode, with phantom testing and benchmarking.
+  - DevSecOps (CI/CD) with cryptography and vulnerability scanners for a safety-critical medical application.
+  - Test-driven development with a behaviour-driven framework to ensure scalability and robustness.
+  - System requirements, risk management and V&V test protocols for Class II and Class III medical devices.
+  - CE mark and FDA submission process and regulatory compliance documentation.

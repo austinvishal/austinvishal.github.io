@@ -1,0 +1,11 @@
+id: float-exoskeleton
+name: Float shoulder exoskeleton
+subtitle: Upper-limb assistive exoskeleton
+organisation: IIT REHAB Technologies
+parent: iit-rehab
+start: 2022
+end: 2023
+stack: [C++, C, Qt, CAN]
+summary: >
+  Control software for an upper-limb shoulder exoskeleton with a 7-DOF
+  series-elastic actuated serial robot.

@@ -1,0 +1,12 @@
+# Your public identity. Used in the site header, page titles, footer links,
+# the CV header and the site URL.
+name: Vishal Ramadoss
+location: Nice, France
+linkedin: vishal-ramadoss
+github: austinvishal
+scholar: https://scholar.google.com/citations?user=vUT17c8AAAAJ&hl=en
+website: https://austinvishal.github.io   # change if you use a custom domain
+
+# Email and phone are NOT stored here. They come from the CONTACT_EMAIL and
+# CONTACT_PHONE environment variables (GitHub repository secrets) and only
+# ever appear on the private CV, never on the website.

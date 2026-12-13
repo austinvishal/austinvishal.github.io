@@ -1,0 +1,11 @@
+id: symoro-gui
+name: SYMORO user interface
+subtitle: Symbolic Modelling of Robots
+organisation: IRCCyN
+parent: irccyn
+start: 2014
+end: 2014
+stack: [Python, OpenGL]
+summary: >
+  Interactive user interface and robot visualisation for the open-source
+  SYMORO platform.

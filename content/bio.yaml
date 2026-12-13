@@ -1,0 +1,55 @@
+# One line about you: page titles and the description shown in Google / link previews.
+headline: Physical AI Engineer
+
+# CV header tagline.
+short: >
+  Physical AI engineer with research and industry experience across
+  real-time systems, robotics, computer vision, medical imaging and
+  learning-based approaches.
+
+# Home page. One item per paragraph.
+home:
+  - >
+    Senior Software Engineer at Caranx Medical, building AI software for
+    TAVI, a minimally invasive heart-valve procedure for aortic stenosis:
+    medical image analysis, closed-loop control and the regulated software
+    process behind Class II and Class III medical devices.
+  - >
+    PhD in robotics from the University of Genoa. Before medical AI, I
+    worked on wearable exoskeletons at the Italian Institute of Technology,
+    a motion simulator for flight and driving at the University of Genoa,
+    and high-performance data pipelines at Amadeus.
+
+# About page. One item per paragraph.
+long:
+  - >
+    I'm a Physical AI engineer with multi-disciplinary research and
+    industry experience in real-time systems, computational geometry,
+    robotics, learning-based approaches, medical imaging and computer
+    vision. I work mostly in C++ and Python, from kinematics and motion
+    control to computer-vision and data pipelines.
+  - >
+    My path took me from electrical engineering in India, through the
+    Erasmus Mundus master's in robotics at Ecole Centrale de Nantes and the
+    University of Genoa, to a PhD in Mechanics, Measurements and Robotics
+    Engineering in Genoa. Since then I've built software for an
+    upper-limb shoulder exoskeleton at the Italian Institute of Technology,
+    a 7-DOF Stewart platform motion simulator, airline seating products at
+    Amadeus, and now AI for surgical procedures at Caranx Medical.
+  - >
+    I enjoy agile product engineering and working across disciplines, and
+    I care about clear communication and leading by example.
+
+origin: India
+
+photo:
+  src: profile.jpg
+  alt: Vishal Ramadoss
+
+languages:
+  - { name: Tamil,   level: Native }
+  - { name: English, level: Proficient }
+  - { name: Italian, level: Advanced }
+  - { name: French,  level: Basic }
+
+# fun_fact: Something fun about you, shown at the bottom of the Home page.

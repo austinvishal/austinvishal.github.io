@@ -1,0 +1,14 @@
+id: unige-research
+company: University of Genoa
+role: Research Engineer
+location: Italy
+start: 2020
+end: 2022
+tags: [cpp, opencv, motion-control, embedded]
+summary: >
+  Research engineering in visuo-tactile perception, motion simulation and
+  robotic inspection.
+highlights:
+  - Visuo-tactile perception with camera-based image recognition using OpenCV.
+  - Software and motion-control team for a 7-DOF Stewart platform motion simulator for full flight and driving simulation, in C++.
+  - Embedded programming and control of camera-equipped robot arms for probing and inspection.
